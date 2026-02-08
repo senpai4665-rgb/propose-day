@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Payal ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    height:100vh;
+    background: radial-gradient(circle at top, #ff9a9e, #fad0c4, #fbc2eb);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+    font-family:'Poppins', sans-serif;
+}
+
+.stars span{
+    position:absolute;
+    width:2px;
+    height:2px;
+    background:white;
+    animation: twinkle 5s infinite;
+    opacity:0.7;
+}
+
+@keyframes twinkle{
+    0%,100%{opacity:0.2}
+    50%{opacity:1}
+}
+
+.card{
+    background:rgba(255,255,255,0.15);
+    backdrop-filter: blur(15px);
+    border-radius:25px;
+    padding:35px;
+    width:90%;
+    max-width:380px;
+    text-align:center;
+    box-shadow:0 30px 60px rgba(0,0,0,0.3);
+    animation: cinematicIn 2s ease;
+}
+
+@keyframes cinematicIn{
+    from{opacity:0; transform:scale(0.9) translateY(30px);}
+    to{opacity:1; transform:scale(1) translateY(0);}
+}
+
+.heart{
+    font-size:60px;
+    animation: heartbeat 1.5s infinite;
+}
+
+@keyframes heartbeat{
+    0%,100%{transform:scale(1)}
+    50%{transform:scale(1.25)}
+}
+
+h1{
+    font-family:'Playfair Display', serif;
+    color:#fff;
+    font-size:28px;
+    margin:15px 0;
+    text-shadow:0 4px 15px rgba(0,0,0,0.3);
+}
+
+p{
+    color:#fff;
+    font-size:16px;
+    line-height:1.7;
+    margin-bottom:20px;
+}
+
+button{
+    background:linear-gradient(135deg,#ff4b6e,#ff758c);
+    border:none;
+    padding:14px 28px;
+    border-radius:40px;
+    font-size:16px;
+    color:white;
+    cursor:pointer;
+    box-shadow:0 10px 25px rgba(0,0,0,0.3);
+    transition:0.4s;
+}
+
+button:hover{
+    transform:scale(1.08);
+}
+
+.hidden{
+    display:none;
+}
+
+.proposal{
+    font-size:20px;
+    font-weight:500;
+    margin-top:20px;
+    animation: fadeIn 2s ease;
+}
+
+@keyframes fadeIn{
+    from{opacity:0}
+    to{opacity:1}
+}
+
+.floating-hearts span{
+    position:absolute;
+    font-size:22px;
+    animation: floatUp 7s linear infinite;
+    opacity:0.8;
+}
+
+@keyframes floatUp{
+    0%{transform:translateY(100vh) scale(0.6); opacity:0}
+    50%{opacity:1}
+    100%{transform:translateY(-10vh) scale(1.2); opacity:0}
+}
+</style>
+</head>
+
+<body>
+
+<!-- Stars -->
+<div class="stars">
+    <span style="top:10%; left:20%"></span>
+    <span style="top:30%; left:70%"></span>
+    <span style="top:50%; left:40%"></span>
+    <span style="top:80%; left:60%"></span>
+</div>
+
+<!-- Floating Hearts -->
+<div class="floating-hearts">
+    <span style="left:10%">❤️</span>
+    <span style="left:30%">💖</span>
+    <span style="left:50%">💘</span>
+    <span style="left:70%">💗</span>
+    <span style="left:90%">❤️</span>
+</div>
+
+<div class="card">
+    <div class="heart">❤️</div>
+    <h1>Payal</h1>
+
+    <p>
+        Every moment with you feels like a beautiful dream.<br>
+        You are my happiness, my calm, my forever.
+    </p>
+
+    <button onclick="reveal()">Tap to Feel My Heart 💌</button>
+
+    <p id="proposal" class="proposal hidden">
+        With all my heart and soul…<br><br>
+        💍 <b>Will you marry me?</b> 💍
+    </p>
+</div>
+
+<!-- Music -->
+<audio id="song">
+    <source src="https://cdn.pixabay.com/download/audio/2022/10/30/audio_6b8c53e3c1.mp3?filename=perfect-romantic-ambient-124679.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+function reveal(){
+    document.getElementById("proposal").classList.remove("hidden");
+    document.getElementById("song").play();
+}
+
+// Random animation effects
+document.querySelectorAll(".floating-hearts span").forEach(h=>{
+    h.style.animationDelay = Math.random()*5 + "s";
+    h.style.fontSize = Math.random()*18 + 18 + "px";
+});
+</script>
+
+</body>
+</html>
